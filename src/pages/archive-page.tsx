@@ -99,6 +99,7 @@ export function ArchivePage() {
             "aws lambda": "AWS Lambda",
             "api gateway": "API Gateway",
             "ion-cms": "I-ON (CMS)",
+            kiro: "Kiro",
           };
 
           const getCategory = (

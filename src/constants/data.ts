@@ -92,13 +92,19 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
       "company": "인스플래닛",
       "role": "Frontend Developer",
       "period": "2026.11 - 진행중",
-      "description": "CrewLink 내부 프로그램 웹으로 컨버팅",
+      "description": "**대한항공 Crewlink 사내 승무원 업무 시스템**의 Next.js 기반 프론트엔드 리뉴얼을 담당하며, 레거시 업무 프로그램의 **WebUI 전환**과 신규 신청·승인 시스템 구축을 진행하고 있습니다.",
       "link": "https://www.unknown.co.kr",
       "groupLinks": {
-        "[대한항공]": "",
+        "대한항공 Crewlink 리뉴얼": ""
       },
       "achievements": [
-        "[대한항공] **승무원용 내부 프로그램 Web으로 컨버팅** ",
+        "[대한항공 Crewlink 리뉴얼] **Next.js, React 기반 사내 승무원 업무 시스템 프론트엔드 리뉴얼** 개발",
+        "[대한항공 Crewlink 리뉴얼] **FAQ 및 Document 통합 관리 기능** 구현 및 **사용자·관리자 권한별 UI 분기** 설계",
+        "[대한항공 Crewlink 리뉴얼] **English Lounge 강좌 신청** 및 **관리자 강좌 관리 기능** 개발",
+        "[대한항공 Crewlink 리뉴얼] **주차 보조비 신청 시스템 WebUI 전환** 및 **신청·승인 프로세스** 구현",
+        "[대한항공 Crewlink 리뉴얼] **조조심야 교통비 신청 시스템 신규 구축** 및 **영수증 OCR 연계 UI** 구현",
+        "[대한항공 Crewlink 리뉴얼] **PC / Tablet / Mobile 환경별 반응형 UI** 및 화면 구조 개선",
+        "[대한항공 Crewlink 리뉴얼] **AI 개발 도구(Kiro)를 활용한 개발 프로세스 도입**으로 구현 생산성 개선"
       ],
       "skills": [
         "scss",
@@ -109,14 +115,12 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "git",
         "github",
         "figma",
+        "kiro",
         "web standards",
-        "web accessibility",
+        "web accessibility"
       ],
       "projectSkills": {
-        "대한항공": ["React", "SCSS", "Figma", "Typescript"],
-        "알바몬 AI 채팅": ["React", "WebSocket", "STOMP", "Zustand", "UX Optimization"],
-        "공통 헤더 컴포넌트": ["Next.js", "TypeScript", "Zustand", "AWS S3", "RBAC"],
-        "잡코리아 리뉴얼": ["React", "jQuery", "SCSS", "Lighthouse", "SEO", "Web Accessibility"]
+        "대한항공 Crewlink 리뉴얼": ["Next.js", "React", "TypeScript", "SCSS", "Responsive UI", "OCR", "RBAC", "Kiro"]
       }
     },
     {
