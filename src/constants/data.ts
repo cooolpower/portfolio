@@ -85,7 +85,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     "name": "김현욱",
     "role": "프론트엔드 개발자",
     "tagline": "웹 환경에서 접근성 높고 완성도 높은 사용자 경험을 만듭니다.",
-    "aboutMe": "**디자인과 확장성 있는 엔지니어링의 교차점**에서 클린하고 시맨틱한 코드를 작성하며, 훌륭한 UX를 완성하는 미세한 디테일에 가치를 두는 프론트엔드 엔지니어입니다.\n\n이전에는 **웍스피어(Worksphere) FE플랫폼 팀**에서 동적 메뉴 엔진 설계, 접근 제어 등 팀 내 **공통 플랫폼 레이어 설계 및 구축**을 했습니다. 또한 **잡코리아 핵심 도메인의 대규모 리뉴얼 퍼블리싱 및 마크업 구조 개선**을 했으며, STOMP 프로토콜과 지수 백오프 자동 복구 알고리즘을 결합한 **고가용성 AI 채팅 아키텍처**를 구현했습니다.\n\n더불어 파트너십 서비스인 **토스알바 연동**을 위한 서버리스 API Gateway/Lambda 연동 인프라 구축을 담당했으며, 하나은행, 알바몬, 게임잡 등 대형 트래픽 서비스의 **웹 표준/웹 접근성 인증마크 획득 대응**과 마크업 표준화를 전담했습니다. 스타트업부터 대기업 플랫폼에 이르는 다양한 크로스 브라우징 및 표준화 경험을 갖추고 있습니다.\n\n개발 외적인 시간에는 최신 웹 명세를 탐독하거나 새로운 UI 컨셉을 리서치하며 충전의 시간을 보냅니다.",
+    "aboutMe": "**디자인과 확장성 있는 엔지니어링의 교차점**에서 클린하고 시맨틱한 코드를 작성하며, 훌륭한 UX를 완성하는 미세한 디테일에 가치를 두는 프론트엔드 엔지니어입니다.\n\n이전에는 **잡코리아(현 웍스피어) FE플랫폼 팀**에서 동적 메뉴 엔진 설계, 접근 제어 등 팀 내 **공통 플랫폼 레이어 설계 및 구축**을 했습니다. 또한 **잡코리아 핵심 도메인의 대규모 리뉴얼 퍼블리싱 및 마크업 구조 개선**을 했으며, STOMP 프로토콜과 지수 백오프 자동 복구 알고리즘을 결합한 **고가용성 AI 채팅 아키텍처**를 구현했습니다.\n\n더불어 파트너십 서비스인 **토스알바 연동**을 위한 서버리스 API Gateway/Lambda 연동 인프라 구축을 담당했으며, 하나은행, 알바몬, 게임잡 등 대형 트래픽 서비스의 **웹 표준/웹 접근성 인증마크 획득 대응**과 마크업 표준화를 전담했습니다. 스타트업부터 대기업 플랫폼에 이르는 다양한 크로스 브라우징 및 표준화 경험을 갖추고 있습니다.\n\n개발 외적인 시간에는 최신 웹 명세를 탐독하거나 새로운 UI 컨셉을 리서치하며 충전의 시간을 보냅니다.",
     "github": "https://github.com/cooolpower",
     "email": "developerjameskim@gmail.com",
     "resume": "/resume.pdf"
@@ -128,7 +128,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
       }
     },
     {
-      "company": "웍스피어 유한책임회사 (구 잡코리아)",
+      "company": "잡코리아 (현 웍스피어)",
       "employmentType": "fulltime",
       "role": "Frontend Developer",
       "period": "2024.05 - 2026.01",
@@ -691,7 +691,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         }
       ],
       "year": "2025",
-      "madeAt": "웍스피어 유한책임회사",
+      "madeAt": "잡코리아 (현 웍스피어)",
       "isFeatured": true
     },
     {
@@ -825,7 +825,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         }
       ],
       "year": "2025",
-      "madeAt": "웍스피어 유한책임회사",
+      "madeAt": "잡코리아 (현 웍스피어)",
       "isFeatured": true
     },
     {
@@ -898,7 +898,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "demo": "https://www.jobkorea.co.kr"
       },
       "year": "2024",
-      "madeAt": "웍스피어 유한책임회사",
+      "madeAt": "잡코리아 (현 웍스피어)",
       "isFeatured": false
     },
     {
@@ -1383,7 +1383,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     "name": "James Kim",
     "role": "Frontend Developer",
     "tagline": "I build accessible, pixel-perfect experiences for the web.",
-    "aboutMe": "I’m a frontend engineer with a deep passion for building **accessible, pixel-perfect user interfaces** that bridge the gap between design and scalable engineering. I take pride in crafting clean, semantic code and have a sharp eye for the small, critical details that elevate user experience.\n\nPreviously, I was at **Worksphere**, where I designed and built robust platform structures, such as dynamic menu engines and fine-grained navigation controls. I also actively drove frontend architecture, leading the **layout publishing for major service renewals at JobKorea**, and constructed highly reliable, offline-resilient **WebSocket architecture for real-time AI chatting**.\n\nOver the years, I’ve worked across diverse environments — partnering with startups, outsourcing agencies, and major platforms like **Toss Albar**, **Kistemp**, and **Netrue**. These experiences have shaped my expertise in web accessibility standards, cross-browser compatibility, and modular frontend architectures.\n\nIn my spare time, you can usually find me researching new web standards, looking through design concepts, or enjoying my time offline recharging for the next build.",
+    "aboutMe": "I’m a frontend engineer with a deep passion for building **accessible, pixel-perfect user interfaces** that bridge the gap between design and scalable engineering. I take pride in crafting clean, semantic code and have a sharp eye for the small, critical details that elevate user experience.\n\nPreviously, I was at **JobKorea (now Worksphere)**, where I designed and built robust platform structures, such as dynamic menu engines and fine-grained navigation controls. I also actively drove frontend architecture, leading the **layout publishing for major service renewals at JobKorea**, and constructed highly reliable, offline-resilient **WebSocket architecture for real-time AI chatting**.\n\nOver the years, I’ve worked across diverse environments — partnering with startups, outsourcing agencies, and major platforms like **Toss Albar**, **Kistemp**, and **Netrue**. These experiences have shaped my expertise in web accessibility standards, cross-browser compatibility, and modular frontend architectures.\n\nIn my spare time, you can usually find me researching new web standards, looking through design concepts, or enjoying my time offline recharging for the next build.",
     "github": "https://github.com/cooolpower",
     "email": "developerjameskim@gmail.com",
     "resume": "/resume_en.pdf"
@@ -1426,9 +1426,9 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
       }
     },
     {
-      "company": "Worksphere LLC (formerly JobKorea)",
+      "company": "JobKorea",
       "employmentType": "fulltime",
-      "role": "Frontend Platform Developer",
+      "role": "Frontend Developer",
       "period": "2024.05 - 2026.01",
       "description": "Led **platform-level contributions** by designing a common UI library, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
       "link": "https://www.jobkorea.co.kr",
@@ -1976,7 +1976,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         }
       ],
       "year": "2025",
-      "madeAt": "Worksphere LLC",
+      "madeAt": "JobKorea (now Worksphere)",
       "isFeatured": true
     },
     {
@@ -2074,7 +2074,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         }
       ],
       "year": "2025",
-      "madeAt": "Worksphere LLC",
+      "madeAt": "JobKorea (now Worksphere)",
       "isFeatured": true
     },
     {
@@ -2147,7 +2147,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "demo": "https://www.jobkorea.co.kr"
       },
       "year": "2024",
-      "madeAt": "Worksphere LLC",
+      "madeAt": "JobKorea (now Worksphere)",
       "isFeatured": false
     },
     {
