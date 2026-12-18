@@ -8,12 +8,18 @@ import { parseHighlight } from "@/utils/parse-highlight";
 import {
   PORTFOLIO_DATA_KO,
   PORTFOLIO_DATA_EN,
+  type EmploymentType,
   type Project,
 } from "@/constants/data";
 import { useLanguage } from "@/components/ui/LanguageContext";
 import { AchievementsList } from "@/components/ui/achievements-list";
 import { ProjectDetailModal } from "@/components/ui/project-detail-modal";
 import * as styles from "./portfolio-page.css";
+
+const EMPLOYMENT_LABEL_KEY = {
+  fulltime: "employmentFulltime",
+  freelance: "employmentFreelance",
+} as const satisfies Record<EmploymentType, string>;
 
 export function PortfolioPage() {
   const { language, translate } = useLanguage();
@@ -63,6 +69,17 @@ export function PortfolioPage() {
                         </h2>
                       )}
                       <h3 className={styles.expRoleTitle}>{career.role}</h3>
+                      {career.employmentType && (
+                        <Badge
+                          className={
+                            styles.employmentBadge[career.employmentType]
+                          }
+                        >
+                          {translate(
+                            EMPLOYMENT_LABEL_KEY[career.employmentType],
+                          )}
+                        </Badge>
+                      )}
                     </div>
                     <p className={styles.expDescription}>
                       {parseHighlight(career.description)}

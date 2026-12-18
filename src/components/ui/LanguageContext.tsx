@@ -18,6 +18,8 @@ const translations = {
   ko: {
     about: "소개",
     experience: "경력사항",
+    employmentFulltime: "정규직",
+    employmentFreelance: "프리랜서",
     projects: "프로젝트",
     skills: "보유기술",
     labs: "실험실",
@@ -59,6 +61,8 @@ const translations = {
   en: {
     about: "About",
     experience: "Experience",
+    employmentFulltime: "Full-time",
+    employmentFreelance: "Freelance",
     projects: "Projects",
     skills: "Skills",
     labs: "Labs",

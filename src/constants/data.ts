@@ -45,9 +45,12 @@ export interface Project {
   isFeatured?: boolean;
 }
 
+export type EmploymentType = "fulltime" | "freelance";
+
 export interface Career {
   company: string;
   role: string;
+  employmentType?: EmploymentType;
   period: string;
   description: string;
   achievements: string[];
@@ -90,8 +93,9 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
   "careers": [
     {
       "company": "인스플래닛",
+      "employmentType": "freelance",
       "role": "Frontend Developer",
-      "period": "2026.11 - 진행중",
+      "period": "2026.10 - 2026.11",
       "description": "**대한항공 Crewlink 사내 승무원 업무 시스템**의 Next.js 기반 프론트엔드 리뉴얼을 담당하며, 레거시 업무 프로그램의 **WebUI 전환**과 신규 신청·승인 시스템 구축을 진행하고 있습니다.",
       "link": "https://www.unknown.co.kr",
       "groupLinks": {
@@ -125,6 +129,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "웍스피어 유한책임회사 (구 잡코리아)",
+      "employmentType": "fulltime",
       "role": "Frontend Developer",
       "period": "2024.05 - 2026.01",
       "description": "공통 UI 라이브러리 설계를 통한 **플랫폼 레벨 기여**를 이끌었으며, 고가용성 **실시간 AI 채팅** 시스템 개발 및 **외부 파트너십 API 연동** 인프라 구축을 주도했습니다.",
@@ -181,6 +186,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)키스템프그룹",
+      "employmentType": "freelance",
       "role": "Web Publisher",
       "period": "2016.02 - 2016.07",
       "description": "대규모 채용 플랫폼 잡코리아의 핵심 도메인 리뉴얼 퍼블리싱 및 모듈 구조 마이그레이션을 담당했습니다.",
@@ -209,6 +215,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "혜안",
+      "employmentType": "freelance",
       "role": "Web Publisher",
       "period": "2015.09 - 2015.12",
       "description": "국민안전처 대국민 서비스 포털의 웹 접근성 및 품질인증마크 획득 대응을 진행했습니다.",
@@ -227,6 +234,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)에이매스컨설팅",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2015.07 - 2015.08",
       "description": "이지웰복지관 포털의 웹 표준화 프레임워크 설계 및 웹 접근성 품질인증마크 획득 대응을 담당했습니다.",
@@ -246,6 +254,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)센트비젼",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2014.10 - 2015.04",
       "description": "모바일 앱 하이브리드 웹뷰 환경 및 고도화된 웹 서비스 플랫폼의 반응형 UI 개발을 진행했습니다.",
@@ -268,6 +277,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "톰앤래빗",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2014.05 - 2014.08",
       "description": "SHAREBLING Version1 초기 구축 및 크로스 브라우징 표준 설계를 리드했습니다.",
@@ -289,6 +299,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "MedBirdie",
+      "employmentType": "fulltime",
       "role": "Web Publisher (Overseas Experience)",
       "period": "2013.02 - 2014.02",
       "description": "홍콩 정부 발주 공공 프로젝트 및 글로벌 교육 e-book, 잡지 서비스 UI/UX 퍼블리싱 설계를 담당했습니다.",
@@ -317,6 +328,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "Netrue Consulting Group",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2011.01 - 2012.10",
       "description": "하나은행 대고객 웹 서비스 인프라의 전반적인 웹 표준화 가이드라인 수립 및 고도화 마크업 작업을 수행했습니다.",
@@ -344,6 +356,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "하나은행",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2010.09 - 2011.01",
       "description": "하나은행 웹 표준 가이드라인 수립 및 대고객 채널 운영을 프리랜서로 수행했습니다.",
@@ -370,6 +383,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "R’s Company",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2010.05 - 2010.05",
       "description": "엔터테인먼트 아티스트 공식 홈페이지 신규 구축을 진행했습니다.",
@@ -387,6 +401,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "의료기관 브랜드 포털",
+      "employmentType": "freelance",
       "role": "Web Designer & Publisher (Freelancer)",
       "period": "2009.11 - 2009.11",
       "description": "다수의 병원 및 의료기관 브랜드 웹사이트 신규 구축 및 UI 퍼블리싱을 수행했습니다.",
@@ -404,6 +419,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "Paran",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2009.05 - 2009.05",
       "description": "포털 플랫폼 Paran.com 내 웹채팅 서비스 화면을 구축했습니다.",
@@ -419,6 +435,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "온비넷",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2008.09 - 2008.09",
       "description": "기업 웹사이트 신규 런칭에 따른 전체 서비스 UI/UX 퍼블리싱 개발을 진행했습니다.",
@@ -437,6 +454,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "All F",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2008.01 - 2008.04",
       "description": "올에프 플랫폼 및 국회의원 이벤트페이지 UI 퍼블리싱 작업을 수행했습니다.",
@@ -454,6 +472,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "미래에셋",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2007.12 - 2007.12",
       "description": "미래에셋 금융 그룹 베트남 지사 공식 웹사이트 구축을 수행했습니다.",
@@ -471,6 +490,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)비이티에이치이",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2007.02 - 2007.08",
       "description": "다수의 한의원 및 성형외과 브랜드 웹사이트 구축에 참여하여 모션 UI와 렌더링 최적화를 전담했습니다.",
@@ -493,6 +513,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "샛커뮤니티",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2006.01 - 2006.10",
       "description": "샛커뮤니티 재직 기간 동안 대형 IT 기업 및 공공기관의 웹 표준 퍼블리싱과 다수 웹사이트를 구축했습니다.",
@@ -518,6 +539,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)YM Agency",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2004.11 - 2005.12",
       "description": "YM Agency 재직 기간 동안 장보고 기념사업회 및 다수 유치원 브랜드 웹사이트 리뉴얼 및 퍼블리싱을 전담했습니다.",
@@ -540,6 +562,7 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
     },
     {
       "company": "(주)이미지메이트",
+      "employmentType": "fulltime",
       "role": "Web Designer",
       "period": "2004.04 - 2004.05",
       "description": "이미지메이트 재직 기간 동안 MBG 홈페이지 리뉴얼 및 프로그램 GUI 디자인을 전담했습니다.",
@@ -1285,10 +1308,21 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "Next.js (App Router)",
         "React",
         "TypeScript",
+        "JavaScript (ES6+)",
+        "jQuery",
         "vanilla-extract",
+        "SCSS (Sass)",
         "Zustand",
         "TanStack Query",
-        "WebSocket (STOMP)"
+        "Axios"
+      ]
+    },
+    {
+      "title": "실시간 통신",
+      "skills": [
+        "WebSocket",
+        "StompJS",
+        "SockJS"
       ]
     },
     {
@@ -1297,6 +1331,8 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "Node.js",
         "AWS API Gateway",
         "AWS Lambda (Serverless)",
+        "AWS S3",
+        "AWS SDK",
         "REST API Design",
         "Bearer Token Auth"
       ]
@@ -1307,7 +1343,36 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "시맨틱 HTML / CSS",
         "웹 접근성 (접근성 인증마크 획득)",
         "반응형 웹 설계",
-        "크로스 브라우징 대응"
+        "크로스 브라우징 대응",
+        "SEO 최적화"
+      ]
+    },
+    {
+      "title": "분석 및 성능 최적화",
+      "skills": [
+        "GA4 (Google Analytics 4)",
+        "Lighthouse"
+      ]
+    },
+    {
+      "title": "협업 및 디자인 도구",
+      "skills": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Bitbucket",
+        "SVN",
+        "Jira",
+        "Confluence",
+        "Slack",
+        "Trello",
+        "Figma",
+        "Photoshop",
+        "Illustrator",
+        "InDesign",
+        "VS Code",
+        "Cursor",
+        "Kiro"
       ]
     }
   ]
@@ -1325,7 +1390,44 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
   },
   "careers": [
     {
+      "company": "Insplanet",
+      "employmentType": "freelance",
+      "role": "Frontend Developer",
+      "period": "2026.10 - 2026.11",
+      "description": "Led the Next.js-based frontend renewal of **Korean Air's Crewlink internal cabin crew operations system**, driving the **WebUI conversion** of legacy business programs and building new application & approval systems.",
+      "link": "https://www.unknown.co.kr",
+      "groupLinks": {
+        "Korean Air Crewlink Renewal": ""
+      },
+      "achievements": [
+        "[Korean Air Crewlink Renewal] **Developed the frontend renewal of the internal cabin crew operations system** using Next.js and React",
+        "[Korean Air Crewlink Renewal] **Implemented integrated FAQ & Document management features** and designed **role-specific UIs for users and administrators**",
+        "[Korean Air Crewlink Renewal] **Built English Lounge course enrollment** and **administrator course management features**",
+        "[Korean Air Crewlink Renewal] **Converted the parking subsidy application system to a WebUI** and implemented **application & approval workflows**",
+        "[Korean Air Crewlink Renewal] **Built a new early-morning/late-night transportation expense system from scratch** and implemented **receipt OCR-integrated UIs**",
+        "[Korean Air Crewlink Renewal] **Delivered responsive UIs tailored for PC / Tablet / Mobile** and improved screen structures",
+        "[Korean Air Crewlink Renewal] **Adopted an AI development tool (Kiro) in the development process** to boost implementation productivity"
+      ],
+      "skills": [
+        "scss",
+        "js",
+        "react",
+        "next",
+        "typescript",
+        "git",
+        "github",
+        "figma",
+        "kiro",
+        "web standards",
+        "web accessibility"
+      ],
+      "projectSkills": {
+        "Korean Air Crewlink Renewal": ["Next.js", "React", "TypeScript", "SCSS", "Responsive UI", "OCR", "RBAC", "Kiro"]
+      }
+    },
+    {
       "company": "Worksphere LLC (formerly JobKorea)",
+      "employmentType": "fulltime",
       "role": "Frontend Platform Developer",
       "period": "2024.05 - 2026.01",
       "description": "Led **platform-level contributions** by designing a common UI library, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
@@ -1382,6 +1484,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Kistemp Group Co., Ltd.",
+      "employmentType": "freelance",
       "role": "Web Publisher",
       "period": "2016.02 - 2016.07",
       "description": "Led web standardization and Web Accessibility (WA) certification compliance for major recruitment platforms including **JobKorea, Albamon, and Gamejob**, dedicated to improving information accessibility.",
@@ -1410,6 +1513,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Hyean",
+      "employmentType": "freelance",
       "role": "Web Publisher",
       "period": "2015.09 - 2015.12",
       "description": "Performed semantic markup and web publishing for the **Ministry of Public Safety and Security** public portals, complying with strict web standards.",
@@ -1428,6 +1532,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "A-Mass Consulting",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2015.07 - 2015.08",
       "description": "Established web standardization framework and publishing structure guidelines for **Ezwel Welfare Center** portal to facilitate systematic UI development.",
@@ -1447,6 +1552,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Centvision Co., Ltd.",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2014.10 - 2015.04",
       "description": "Delivered **responsive UI markup** and cross-browsing optimizations tailored for various mobile apps and web platforms.",
@@ -1469,6 +1575,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Tom & Rabbit",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2014.05 - 2014.08",
       "description": "Managed **UI publishing and layout design** for large-scale e-commerce and shopping platforms, ensuring cross-browser and mobile compatibility.",
@@ -1490,6 +1597,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "MedBirdie",
+      "employmentType": "fulltime",
       "role": "Web Publisher (Overseas Experience)",
       "period": "2013.02 - 2014.02",
       "description": "Led multi-device markup and publishing design for the **Hong Kong Government e-book** project and **KEYPAD magazine** layouts as part of an overseas collaboration.",
@@ -1515,6 +1623,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Netrue Consulting Group",
+      "employmentType": "fulltime",
       "role": "Web Publisher",
       "period": "2011.01 - 2012.10",
       "description": "Executed web standardization and Web Accessibility (WA) renewals for Hana Bank and affiliates.",
@@ -1542,6 +1651,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Hana Bank",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2010.09 - 2011.01",
       "description": "Managed web standard layout assets and operated financial portals as a freelancer.",
@@ -1568,6 +1678,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "R’s Company",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2010.05 - 2010.05",
       "description": "Built the Rotiple Sky official website.",
@@ -1585,6 +1696,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Medical Portal",
+      "employmentType": "freelance",
       "role": "Web Designer & Publisher (Freelancer)",
       "period": "2009.11 - 2009.11",
       "description": "Designed user interfaces and published responsive layouts for multiple **hospital portal sites**.",
@@ -1602,6 +1714,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Paran",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2009.05 - 2009.05",
       "description": "Implemented the web chatting layout for Paran.com.",
@@ -1617,6 +1730,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Onbinet",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2008.09 - 2008.09",
       "description": "Performed website UI publishing and layout maintenance.",
@@ -1635,6 +1749,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "All F",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2008.01 - 2008.04",
       "description": "Published AllF portal site and political campaign promo pages.",
@@ -1652,6 +1767,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Mirae Asset",
+      "employmentType": "freelance",
       "role": "Web Publisher (Freelancer)",
       "period": "2007.12 - 2007.12",
       "description": "Built the multi-lingual global corporate website for **Mirae Asset Vietnam branch**, ensuring regional alignment and optimization.",
@@ -1669,6 +1785,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "BETHE Co., Ltd.",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2007.02 - 2007.08",
       "description": "Designed user interfaces and published responsive layouts for multiple **hospital portal sites**.",
@@ -1691,6 +1808,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "Sat Community",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2006.01 - 2006.10",
       "description": "Managed UI components for HP Online Store and developed portal systems for diverse public entities.",
@@ -1716,6 +1834,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "YM Agency",
+      "employmentType": "fulltime",
       "role": "Web Designer & Publisher",
       "period": "2004.11 - 2005.12",
       "description": "Managed educational templates and public learning portals.",
@@ -1738,6 +1857,7 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
     },
     {
       "company": "ImageMate",
+      "employmentType": "fulltime",
       "role": "Web Designer",
       "period": "2004.04 - 2004.05",
       "description": "Managed HP Online Store layout and public learning portals.",
@@ -2437,10 +2557,21 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "Next.js (App Router)",
         "React",
         "TypeScript",
+        "JavaScript (ES6+)",
+        "jQuery",
         "vanilla-extract",
+        "SCSS (Sass)",
         "Zustand",
         "TanStack Query",
-        "WebSocket (STOMP)"
+        "Axios"
+      ]
+    },
+    {
+      "title": "Real-time Communication",
+      "skills": [
+        "WebSocket",
+        "StompJS",
+        "SockJS"
       ]
     },
     {
@@ -2449,6 +2580,8 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "Node.js",
         "AWS API Gateway",
         "AWS Lambda (Serverless)",
+        "AWS S3",
+        "AWS SDK",
         "REST API Design",
         "Bearer Token Auth"
       ]
@@ -2459,7 +2592,36 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "Semantic HTML / CSS",
         "Web Accessibility (WA Certified)",
         "Responsive Web Layouts",
-        "Cross-Browser Compatibility"
+        "Cross-Browser Compatibility",
+        "SEO Optimization"
+      ]
+    },
+    {
+      "title": "Analytics & Performance",
+      "skills": [
+        "GA4 (Google Analytics 4)",
+        "Lighthouse"
+      ]
+    },
+    {
+      "title": "Collaboration & Design Tools",
+      "skills": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Bitbucket",
+        "SVN",
+        "Jira",
+        "Confluence",
+        "Slack",
+        "Trello",
+        "Figma",
+        "Photoshop",
+        "Illustrator",
+        "InDesign",
+        "VS Code",
+        "Cursor",
+        "Kiro"
       ]
     }
   ]

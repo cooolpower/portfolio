@@ -1,4 +1,4 @@
-import { style } from "@vanilla-extract/css";
+import { style, styleVariants } from "@vanilla-extract/css";
 import { vars } from "@/styles/theme.css";
 
 export const pageWrapper = style({
@@ -90,6 +90,31 @@ export const expRoleTitle = style({
   fontWeight: "400",
   color: vars.color.expRoleTitleColor,
   margin: 0,
+});
+
+const employmentBadgeBase = style({
+  alignSelf: "center",
+  flexShrink: 0,
+  padding: `0.125rem ${vars.space[2]}`,
+  fontSize: "0.6875rem",
+  lineHeight: 1.4,
+});
+
+export const employmentBadge = styleVariants({
+  fulltime: [
+    employmentBadgeBase,
+    {
+      borderColor: "rgba(59, 130, 246, 0.4)", // blue-500
+      color: "rgba(59, 130, 246, 1)",
+    },
+  ],
+  freelance: [
+    employmentBadgeBase,
+    {
+      borderColor: "rgba(16, 185, 129, 0.4)", // emerald-500
+      color: "rgba(16, 185, 129, 1)",
+    },
+  ],
 });
 
 export const expCompanyLink = style({
