@@ -1,5 +1,5 @@
 import { style, styleVariants } from "@vanilla-extract/css";
-import { vars } from "@/styles/theme.css";
+import { lightThemeClass, vars } from "@/styles/theme.css";
 
 export const pageWrapper = style({
   width: "100%",
@@ -106,6 +106,13 @@ export const employmentBadge = styleVariants({
     {
       borderColor: "rgba(59, 130, 246, 0.4)", // blue-500
       color: "rgba(59, 130, 246, 1)",
+      selectors: {
+        [`${lightThemeClass} &`]: {
+          backgroundColor: "rgba(59, 130, 246, 1)",
+          borderColor: "rgba(59, 130, 246, 1)",
+          color: "#ffffff",
+        },
+      },
     },
   ],
   freelance: [
@@ -113,6 +120,13 @@ export const employmentBadge = styleVariants({
     {
       borderColor: "rgba(16, 185, 129, 0.4)", // emerald-500
       color: "rgba(16, 185, 129, 1)",
+      selectors: {
+        [`${lightThemeClass} &`]: {
+          backgroundColor: "rgba(16, 185, 129, 1)",
+          borderColor: "rgba(16, 185, 129, 1)",
+          color: "#ffffff",
+        },
+      },
     },
   ],
 });

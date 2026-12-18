@@ -106,16 +106,14 @@ export const navLine = style({
   selectors: {
     [`${navItem}:hover &`]: {
       width: "64px",
-      //backgroundColor: vars.color.ring,
-      backgroundColor: "rgb(255, 255, 255)"
+      backgroundColor: vars.color.primary,
     },
   },
 });
 
 export const navLineActive = style({
   width: "64px",
-  //backgroundColor: vars.color.ring,
-  backgroundColor: "rgb(255, 255, 255)"
+  backgroundColor: vars.color.primary,
 });
 
 export const navText = style({
@@ -127,15 +125,13 @@ export const navText = style({
   fontWeight: vars.fontWeight.semibold,
   selectors: {
     [`${navItem}:hover &`]: {
-      //color: vars.color.ring,
-      color: "rgb(255, 255, 255)"
+      color: vars.color.primary,
     },
   },
 });
 
 export const navTextActive = style({
-  //color: vars.color.ring,
-  color: "rgb(255, 255, 255)"
+  color: vars.color.primary,
 });
 
 export const socialLinks = style({
