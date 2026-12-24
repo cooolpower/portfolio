@@ -189,8 +189,8 @@ def build_pdf(data, output_filename, lang="ko"):
     ])))
     story.append(Spacer(1, 8))
     
-    # Helper to draw a section divider
-    def add_section_header(title):
+    # Helper to create section divider flowables
+    def make_section_header(title):
         p = Paragraph(title, section_header_text_style)
         header_table = Table([[p]], colWidths=[540])
         header_table.setStyle(TableStyle([
@@ -200,8 +200,13 @@ def build_pdf(data, output_filename, lang="ko"):
             ('LEFTPADDING', (0,0), (-1,-1), 0),
             ('RIGHTPADDING', (0,0), (-1,-1), 0)
         ]))
-        story.append(header_table)
-        story.append(Spacer(1, 6))
+        header_table.keepWithNext = True
+        spacer = Spacer(1, 6)
+        spacer.keepWithNext = True
+        return [header_table, spacer]
+
+    def add_section_header(title):
+        story.extend(make_section_header(title))
 
     # 2. About Me
     add_section_header("ABOUT ME" if lang == "en" else "소개")
@@ -215,18 +220,27 @@ def build_pdf(data, output_filename, lang="ko"):
         # Left side: Date timeline
         left_flow = [Paragraph(career["period"], timeline_style)]
         
-        # Right side: Job Details
-        right_flow = []
+        # Right side: Job Details (split into multi-row table per project group so long careers can break cleanly across pages)
+        header_flow = []
         company_name = format_text(career['company'])
+        emp_type = career.get('employmentType')
+        emp_badge = ""
+        if emp_type == "fulltime":
+            emp_label = "Full-time" if lang == "en" else "정규직"
+            emp_badge = f' <font color="#2563eb" size="8">[{emp_label}]</font>'
+        elif emp_type == "freelance":
+            emp_label = "Freelance" if lang == "en" else "프리랜서"
+            emp_badge = f' <font color="#059669" size="8">[{emp_label}]</font>'
+
         if career.get('link'):
-            company_display = f"<b><a href=\"{career['link']}\" color=\"#0d9488\">{company_name}</a></b> @ {career['role']}"
+            company_display = f"<b><a href=\"{career['link']}\" color=\"#0d9488\">{company_name}</a></b> @ {career['role']}{emp_badge}"
         else:
-            company_display = f"<b>{company_name}</b> @ {career['role']}"
-        right_flow.append(Paragraph(company_display, job_title_style))
-        right_flow.append(Spacer(1, 2))
+            company_display = f"<b>{company_name}</b> @ {career['role']}{emp_badge}"
+        header_flow.append(Paragraph(company_display, job_title_style))
+        header_flow.append(Spacer(1, 2))
         
         if career.get("description"):
-            right_flow.append(Paragraph(format_text(career["description"]), job_desc_style))
+            header_flow.append(Paragraph(format_text(career["description"]), job_desc_style))
             
         # Group achievements by group name
         grouped_achievements = []
@@ -247,44 +261,60 @@ def build_pdf(data, output_filename, lang="ko"):
                 grouped_achievements.append(current_group)
                 
         group_links = career.get('groupLinks', {})
+        group_flows = []
         for group in grouped_achievements:
+            g_flow = []
             if group['name']:
                 group_style = ParagraphStyle(
                     'GroupHeaderStyle', parent=job_title_style, fontSize=8.5, leading=12, spaceBefore=4, spaceAfter=2
                 )
                 display_name = format_text(group['name'])
-                if group_links and group['name'] in group_links:
+                if group_links and group_links.get(group['name']):
                     display_name = f'<a href="{group_links[group["name"]]}" color="#0d9488">{display_name}</a>'
-                right_flow.append(Paragraph(display_name, group_style))
+                g_flow.append(Paragraph(display_name, group_style))
                 for item in group['items']:
-                    right_flow.append(Paragraph(f"&bull; {format_text(item)}", ParagraphStyle(
+                    g_flow.append(Paragraph(f"&bull; {format_text(item)}", ParagraphStyle(
                         'GroupBullet', parent=bullet_style, leftIndent=22, firstLineIndent=-10
                     )))
             else:
                 for item in group['items']:
-                    right_flow.append(Paragraph(f"&bull; {format_text(item)}", bullet_style))
-            
+                    g_flow.append(Paragraph(f"&bull; {format_text(item)}", bullet_style))
+            group_flows.append(g_flow)
+
+        table_rows = []
+        if group_flows:
+            table_rows.append([left_flow, header_flow + group_flows[0]])
+            for g_flow in group_flows[1:]:
+                table_rows.append(["", g_flow])
+        else:
+            table_rows.append([left_flow, header_flow])
+
         if career.get("skills"):
             skills_txt = f"<i>Skills: {', '.join(career['skills'])}</i>"
-            right_flow.append(Paragraph(skills_txt, ParagraphStyle(
+            table_rows[-1][1].append(Paragraph(skills_txt, ParagraphStyle(
                 'JobSkills', parent=body_style, fontSize=8, textColor=colors.HexColor('#64748b'), spaceBefore=2
             )))
             
-        right_flow.append(Spacer(1, 8))
+        table_rows[-1][1].append(Spacer(1, 8))
         
         # Row table to align left and right parts
         # Total width = 540 (left=120, right=420)
-        entry_table = Table([[left_flow, right_flow]], colWidths=[120, 420])
+        entry_table = Table(table_rows, colWidths=[120, 420])
         entry_table.setStyle(TableStyle([
             ('VALIGN', (0,0), (-1,-1), 'TOP'),
             ('LEFTPADDING', (0,0), (-1,-1), 0),
             ('RIGHTPADDING', (0,0), (-1,-1), 0),
-            ('TOPPADDING', (0,0), (-1,-1), 2),
-            ('BOTTOMPADDING', (0,0), (-1,-1), 4),
+            ('TOPPADDING', (0,0), (-1,-1), 0),
+            ('BOTTOMPADDING', (0,0), (-1,-1), 0),
+            ('TOPPADDING', (0,0), (-1,0), 2),
+            ('BOTTOMPADDING', (0,-1), (-1,-1), 4),
         ]))
         
-        # Keep each career entry together on one page if possible
-        story.append(KeepTogether([entry_table]))
+        # Keep single-group career entries together; allow multi-group entries to split cleanly between groups
+        if len(table_rows) == 1:
+            story.append(KeepTogether([entry_table]))
+        else:
+            story.append(entry_table)
         
     story.append(Spacer(1, 4))
     
@@ -329,7 +359,7 @@ def build_pdf(data, output_filename, lang="ko"):
     story.append(Spacer(1, 4))
     
     # 5. Skills
-    add_section_header("SKILLS" if lang == "en" else "보유 기술")
+    skills_header = make_section_header("SKILLS" if lang == "en" else "보유 기술")
     
     skill_rows = []
     for cat in skills:
@@ -345,7 +375,7 @@ def build_pdf(data, output_filename, lang="ko"):
         ('TOPPADDING', (0,0), (-1,-1), 2),
         ('BOTTOMPADDING', (0,0), (-1,-1), 2),
     ]))
-    story.append(KeepTogether([skills_table]))
+    story.append(KeepTogether([*skills_header, skills_table]))
     
     # Build Document
     doc.build(story)

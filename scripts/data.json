@@ -4,23 +4,71 @@
       "name": "김현욱",
       "role": "프론트엔드 개발자",
       "tagline": "웹 환경에서 접근성 높고 완성도 높은 사용자 경험을 만듭니다.",
-      "aboutMe": "**디자인과 확장성 있는 엔지니어링의 교차점**에서 클린하고 시맨틱한 코드를 작성하며, 훌륭한 UX를 완성하는 미세한 디테일에 가치를 두는 프론트엔드 엔지니어입니다.\n\n이전에는 **웍스피어(Worksphere) FE플랫폼 팀**에서 동적 메뉴 엔진 설계, 접근 제어 등 팀 내 **공통 플랫폼 레이어 설계 및 구축**을 했습니다. 또한 **잡코리아 핵심 도메인의 대규모 리뉴얼 퍼블리싱 및 마크업 구조 개선**을 했으며, STOMP 프로토콜과 지수 백오프 자동 복구 알고리즘을 결합한 **고가용성 AI 채팅 아키텍처**를 구현했습니다.\n\n더불어 파트너십 서비스인 **토스알바 연동**을 위한 서버리스 API Gateway/Lambda 연동 인프라 구축을 담당했으며, 하나은행, 알바몬, 게임잡 등 대형 트래픽 서비스의 **웹 표준/웹 접근성 인증마크 획득 대응**과 마크업 표준화를 전담했습니다. 스타트업부터 대기업 플랫폼에 이르는 다양한 크로스 브라우징 및 표준화 경험을 갖추고 있습니다.\n\n개발 외적인 시간에는 최신 웹 명세를 탐독하거나 새로운 UI 컨셉을 리서치하며 충전의 시간을 보냅니다.",
+      "aboutMe": "**디자인과 확장성 있는 엔지니어링의 교차점**에서 클린하고 시맨틱한 코드를 작성하며, 훌륭한 UX를 완성하는 미세한 디테일에 가치를 두는 프론트엔드 엔지니어입니다.\n\n이전에는 **잡코리아(현 웍스피어) FE플랫폼 팀**에서 동적 메뉴 엔진 설계, 접근 제어 등 팀 내 **공통 플랫폼 레이어 설계 및 구축**을 했습니다. 또한 **잡코리아 핵심 도메인의 대규모 리뉴얼 퍼블리싱 및 마크업 구조 개선**을 했으며, STOMP 프로토콜과 지수 백오프 자동 복구 알고리즘을 결합한 **고가용성 AI 채팅 아키텍처**를 구현했습니다.\n\n더불어 파트너십 서비스인 **토스알바 연동**을 위한 서버리스 API Gateway/Lambda 연동 인프라 구축을 담당했으며, 하나은행, 알바몬, 게임잡 등 대형 트래픽 서비스의 **웹 표준/웹 접근성 인증마크 획득 대응**과 마크업 표준화를 전담했습니다. 스타트업부터 대기업 플랫폼에 이르는 다양한 크로스 브라우징 및 표준화 경험을 갖추고 있습니다.\n\n개발 외적인 시간에는 최신 웹 명세를 탐독하거나 새로운 UI 컨셉을 리서치하며 충전의 시간을 보냅니다.",
       "github": "https://github.com/cooolpower",
       "email": "developerjameskim@gmail.com",
       "resume": "/resume.pdf"
     },
     "careers": [
       {
-        "company": "웍스피어 유한책임회사 (구 잡코리아)",
+        "company": "인스플래닛",
+        "employmentType": "freelance",
+        "role": "Frontend Developer",
+        "period": "2026.10 - 2026.11",
+        "description": "**대한항공 Crewlink 사내 승무원 업무 시스템**의 Next.js 기반 프론트엔드 리뉴얼을 담당하며, 레거시 업무 프로그램의 **WebUI 전환**과 신규 신청·승인 시스템 구축을 진행하고 있습니다.",
+        "link": "https://www.unknown.co.kr",
+        "groupLinks": {
+          "대한항공 Crewlink 리뉴얼": ""
+        },
+        "achievements": [
+          "[대한항공 Crewlink 리뉴얼] **Next.js, React 기반 사내 승무원 업무 시스템 프론트엔드 리뉴얼** 개발",
+          "[대한항공 Crewlink 리뉴얼] **FAQ 및 Document 통합 관리 기능** 구현 및 **사용자·관리자 권한별 UI 분기** 설계",
+          "[대한항공 Crewlink 리뉴얼] **English Lounge 강좌 신청** 및 **관리자 강좌 관리 기능** 개발",
+          "[대한항공 Crewlink 리뉴얼] **주차 보조비 신청 시스템 WebUI 전환** 및 **신청·승인 프로세스** 구현",
+          "[대한항공 Crewlink 리뉴얼] **조조심야 교통비 신청 시스템 신규 구축** 및 **영수증 OCR 연계 UI** 구현",
+          "[대한항공 Crewlink 리뉴얼] **PC / Tablet / Mobile 환경별 반응형 UI** 및 화면 구조 개선",
+          "[대한항공 Crewlink 리뉴얼] **AI 개발 도구(Kiro)를 활용한 개발 프로세스 도입**으로 구현 생산성 개선"
+        ],
+        "skills": [
+          "scss",
+          "js",
+          "react",
+          "next",
+          "typescript",
+          "git",
+          "github",
+          "figma",
+          "kiro",
+          "web standards",
+          "web accessibility"
+        ],
+        "projectSkills": {
+          "대한항공 Crewlink 리뉴얼": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "SCSS",
+            "Responsive UI",
+            "OCR",
+            "RBAC",
+            "Kiro"
+          ]
+        }
+      },
+      {
+        "company": "잡코리아 (현 웍스피어)",
+        "employmentType": "fulltime",
         "role": "Frontend Developer",
         "period": "2024.05 - 2026.01",
-        "description": "공통 UI 라이브러리 설계를 통한 **플랫폼 레벨 기여**를 이끌었으며, 고가용성 **실시간 AI 채팅** 시스템 개발 및 **외부 파트너십 API 연동** 인프라 구축을 주도했습니다.",
+        "description": "공통 UI 라이브러리 설계를 통한 **플랫폼 레벨 기여**와 포인트·채팅 **운영 관리 CMS 구축**을 이끌었으며, 고가용성 **실시간 AI 채팅** 시스템 개발 및 **외부 파트너십 API 연동** 인프라 구축을 주도했습니다.",
         "link": "https://www.jobkorea.co.kr",
         "groupLinks": {
           "공통 헤더 컴포넌트": "https://www.jobkorea.co.kr",
           "잡코리아 리뉴얼": "https://web.archive.org/web/20191224224437/https://www.jobkorea.co.kr/",
           "알바몬 AI 채팅": "https://chat-front.albamon.com/personal/2/chat-list",
-          "토스 Open API (토스알바)": "https://alba.toss.im"
+          "토스 Open API (토스알바)": "https://alba.toss.im",
+          "잡코리아 Point CMS 개발": "",
+          "잡코리아 Chat CMS 개발": ""
         },
         "achievements": [
           "[토스 Open API (토스알바)] **AWS API Gateway + Lambda 서버리스 아키텍처 설계** 및 **내부 데이터 모델 재정의 및 응답 가공 로직 구현**",
@@ -28,6 +76,20 @@
           "[알바몬 AI 채팅] **WebSocket 기반의 AI 채팅 UI 아키텍처 설계** 및 **실시간 메시지 상태 동기화 로직 구현**",
           "[알바몬 AI 채팅] **지수 백오프(Exponential Backoff) 자동 재연결** 및 **낙관적 업데이트(Optimistic Updates)**를 적용하여 사용자 체감 지연 시간 단축",
           "[알바몬 AI 채팅] **모바일 브라우저 슬립 상태 복구 시 데이터 유실 방지**를 위한 세션 관리 로직 설계",
+          "[잡코리아 Point CMS 개발] **Next.js 및 TypeScript 기반 포인트(비즈머니) 관리 CMS 프론트엔드** 설계 및 개발",
+          "[잡코리아 Point CMS 개발] **AG Grid 기반 광고 예산, 결제 및 환불 내역 관리 시스템** 구현과 **조건별 데이터 검색 및 조회** 기능 개발",
+          "[잡코리아 Point CMS 개발] **TanStack Query 기반 서버 상태 관리 및 API 연동**을 통한 포인트 지급, 결제 내역 및 환불 관리 기능 구현",
+          "[잡코리아 Point CMS 개발] **환불 1·2차 승인 프로세스** 및 승인·반려 상태에 따른 관리 기능 구현",
+          "[잡코리아 Point CMS 개발] **React Hook Form 기반 포인트 지급 입력 폼** 및 유효성 검증 로직 구현",
+          "[잡코리아 Point CMS 개발] **성과형 광고 예산 모니터링** 및 관리자 권한에 따른 **광고 중지 기능** 개발",
+          "[잡코리아 Point CMS 개발] **일별·월별 포인트 적립·사용·환불·소멸 통계 조회** 및 **엑셀 다운로드** 기능 구현",
+          "[잡코리아 Chat CMS 개발] **Next.js 및 TypeScript 기반 채팅 서비스 운영 관리 CMS 프론트엔드** 설계 및 개발",
+          "[잡코리아 Chat CMS 개발] **AG Grid 기반 채팅방 및 신고 내역 관리 시스템** 구현, **회원 유형·기간·아이디별 검색 및 데이터 조회** 기능 개발",
+          "[잡코리아 Chat CMS 개발] **TanStack Query 기반 서버 상태 관리 및 API 연동**, 채팅 메시지 **무한 스크롤 및 페이지네이션** 구현",
+          "[잡코리아 Chat CMS 개발] **개인정보 보호를 위한 회원 이름·연락처 마스킹 해제** 및 **개인정보 열람 확인 절차** 구현",
+          "[잡코리아 Chat CMS 개발] **서비스별 채팅 금칙어 등록·수정·삭제** 및 실서버 반영 기능 개발",
+          "[잡코리아 Chat CMS 개발] **메인 및 서브 서비스별 대표 채널 관리 기능** 구현",
+          "[잡코리아 Chat CMS 개발] **채팅방 개설 추이, 유입 경로 및 회원 연령별 통계 대시보드**와 **엑셀 다운로드** 기능 개발",
           "[공통 헤더 컴포넌트] **Next.js 및 TypeScript 기반의 전사 공통 헤더 및 GNB 컴포넌트 설계**로 UI 일관성 확보 및 협업 표준화",
           "[공통 헤더 컴포넌트] **Admin 시스템 연동 메뉴 관리 구조 설계** 및 **RBAC(역할 기반 접근 제어) 동적 렌더링 구현**",
           "[공통 헤더 컴포넌트] **Zustand 활용 전역 네비게이션 상태 관리 및 AWS S3 활용 히스토리 관리/보안 접근** 최적화",
@@ -57,7 +119,14 @@
           "websocket",
           "stomp",
           "vanilla-extract",
-          "zustand"
+          "zustand",
+          "tanstack query",
+          "react hook form",
+          "ag grid",
+          "day.js",
+          "gitlab",
+          "cursor",
+          "slack"
         ],
         "projectSkills": {
           "토스 Open API (토스알바)": [
@@ -73,6 +142,22 @@
             "STOMP",
             "Zustand",
             "UX Optimization"
+          ],
+          "잡코리아 Point CMS 개발": [
+            "Next.js (App Router)",
+            "TypeScript",
+            "TanStack Query",
+            "React Hook Form",
+            "AG Grid Community",
+            "Day.js"
+          ],
+          "잡코리아 Chat CMS 개발": [
+            "Next.js (App Router)",
+            "TypeScript",
+            "TanStack Query",
+            "AG Grid Community",
+            "Day.js",
+            "react-intersection-observer"
           ],
           "공통 헤더 컴포넌트": [
             "Next.js",
@@ -93,6 +178,7 @@
       },
       {
         "company": "(주)키스템프그룹",
+        "employmentType": "freelance",
         "role": "Web Publisher",
         "period": "2016.02 - 2016.07",
         "description": "대규모 채용 플랫폼 잡코리아의 핵심 도메인 리뉴얼 퍼블리싱 및 모듈 구조 마이그레이션을 담당했습니다.",
@@ -116,11 +202,12 @@
           "cross browsing",
           "photoshop",
           "illustrator",
-          "sass"
+          "scss"
         ]
       },
       {
         "company": "혜안",
+        "employmentType": "freelance",
         "role": "Web Publisher",
         "period": "2015.09 - 2015.12",
         "description": "국민안전처 대국민 서비스 포털의 웹 접근성 및 품질인증마크 획득 대응을 진행했습니다.",
@@ -139,6 +226,7 @@
       },
       {
         "company": "(주)에이매스컨설팅",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2015.07 - 2015.08",
         "description": "이지웰복지관 포털의 웹 표준화 프레임워크 설계 및 웹 접근성 품질인증마크 획득 대응을 담당했습니다.",
@@ -158,6 +246,7 @@
       },
       {
         "company": "(주)센트비젼",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2014.10 - 2015.04",
         "description": "모바일 앱 하이브리드 웹뷰 환경 및 고도화된 웹 서비스 플랫폼의 반응형 UI 개발을 진행했습니다.",
@@ -180,6 +269,7 @@
       },
       {
         "company": "톰앤래빗",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2014.05 - 2014.08",
         "description": "SHAREBLING Version1 초기 구축 및 크로스 브라우징 표준 설계를 리드했습니다.",
@@ -201,6 +291,7 @@
       },
       {
         "company": "MedBirdie",
+        "employmentType": "fulltime",
         "role": "Web Publisher (Overseas Experience)",
         "period": "2013.02 - 2014.02",
         "description": "홍콩 정부 발주 공공 프로젝트 및 글로벌 교육 e-book, 잡지 서비스 UI/UX 퍼블리싱 설계를 담당했습니다.",
@@ -229,6 +320,7 @@
       },
       {
         "company": "Netrue Consulting Group",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2011.01 - 2012.10",
         "description": "하나은행 대고객 웹 서비스 인프라의 전반적인 웹 표준화 가이드라인 수립 및 고도화 마크업 작업을 수행했습니다.",
@@ -256,6 +348,7 @@
       },
       {
         "company": "하나은행",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2010.09 - 2011.01",
         "description": "하나은행 웹 표준 가이드라인 수립 및 대고객 채널 운영을 프리랜서로 수행했습니다.",
@@ -282,6 +375,7 @@
       },
       {
         "company": "R’s Company",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2010.05 - 2010.05",
         "description": "엔터테인먼트 아티스트 공식 홈페이지 신규 구축을 진행했습니다.",
@@ -299,6 +393,7 @@
       },
       {
         "company": "의료기관 브랜드 포털",
+        "employmentType": "freelance",
         "role": "Web Designer & Publisher (Freelancer)",
         "period": "2009.11 - 2009.11",
         "description": "다수의 병원 및 의료기관 브랜드 웹사이트 신규 구축 및 UI 퍼블리싱을 수행했습니다.",
@@ -316,6 +411,7 @@
       },
       {
         "company": "Paran",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2009.05 - 2009.05",
         "description": "포털 플랫폼 Paran.com 내 웹채팅 서비스 화면을 구축했습니다.",
@@ -331,6 +427,7 @@
       },
       {
         "company": "온비넷",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2008.09 - 2008.09",
         "description": "기업 웹사이트 신규 런칭에 따른 전체 서비스 UI/UX 퍼블리싱 개발을 진행했습니다.",
@@ -349,6 +446,7 @@
       },
       {
         "company": "All F",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2008.01 - 2008.04",
         "description": "올에프 플랫폼 및 국회의원 이벤트페이지 UI 퍼블리싱 작업을 수행했습니다.",
@@ -366,6 +464,7 @@
       },
       {
         "company": "미래에셋",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2007.12 - 2007.12",
         "description": "미래에셋 금융 그룹 베트남 지사 공식 웹사이트 구축을 수행했습니다.",
@@ -383,6 +482,7 @@
       },
       {
         "company": "(주)비이티에이치이",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2007.02 - 2007.08",
         "description": "다수의 한의원 및 성형외과 브랜드 웹사이트 구축에 참여하여 모션 UI와 렌더링 최적화를 전담했습니다.",
@@ -405,6 +505,7 @@
       },
       {
         "company": "샛커뮤니티",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2006.01 - 2006.10",
         "description": "샛커뮤니티 재직 기간 동안 대형 IT 기업 및 공공기관의 웹 표준 퍼블리싱과 다수 웹사이트를 구축했습니다.",
@@ -430,6 +531,7 @@
       },
       {
         "company": "(주)YM Agency",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2004.11 - 2005.12",
         "description": "YM Agency 재직 기간 동안 장보고 기념사업회 및 다수 유치원 브랜드 웹사이트 리뉴얼 및 퍼블리싱을 전담했습니다.",
@@ -452,6 +554,7 @@
       },
       {
         "company": "(주)이미지메이트",
+        "employmentType": "fulltime",
         "role": "Web Designer",
         "period": "2004.04 - 2004.05",
         "description": "이미지메이트 재직 기간 동안 MBG 홈페이지 리뉴얼 및 프로그램 GUI 디자인을 전담했습니다.",
@@ -565,7 +668,7 @@
           }
         ],
         "year": "2025",
-        "madeAt": "웍스피어 유한책임회사",
+        "madeAt": "잡코리아 (현 웍스피어)",
         "isFeatured": true
       },
       {
@@ -699,8 +802,142 @@
           }
         ],
         "year": "2025",
-        "madeAt": "웍스피어 유한책임회사",
+        "madeAt": "잡코리아 (현 웍스피어)",
         "isFeatured": true
+      },
+      {
+        "id": "jobkorea-point-cms",
+        "title": "잡코리아 Point CMS 개발",
+        "subtitle": "포인트(비즈머니) 지급·결제·환불 승인 및 광고 예산 운영 관리 CMS 구축",
+        "role": "프론트엔드 UI/UX 개발",
+        "image": [],
+        "period": {
+          "start": "2025.02",
+          "end": "2025.03"
+        },
+        "techStack": [
+          {
+            "category": "frontend",
+            "name": "Next.js (App Router)"
+          },
+          {
+            "category": "frontend",
+            "name": "TypeScript"
+          },
+          {
+            "category": "frontend",
+            "name": "TanStack Query"
+          },
+          {
+            "category": "frontend",
+            "name": "React Hook Form"
+          },
+          {
+            "category": "frontend",
+            "name": "AG Grid Community"
+          },
+          {
+            "category": "frontend",
+            "name": "Day.js"
+          },
+          {
+            "category": "devops",
+            "name": "GitLab"
+          },
+          {
+            "category": "ide",
+            "name": "Cursor"
+          },
+          {
+            "category": "ide",
+            "name": "Slack"
+          },
+          {
+            "category": "ide",
+            "name": "Jira"
+          },
+          {
+            "category": "ide",
+            "name": "Confluence"
+          },
+          {
+            "category": "ide",
+            "name": "Figma"
+          }
+        ],
+        "summary": "Next.js(App Router) 및 TypeScript 기반 포인트(비즈머니) 관리 CMS 프론트엔드를 설계·개발했습니다. AG Grid 기반 광고 예산·결제·환불 내역 조회, 환불 1·2차 승인 프로세스, React Hook Form 포인트 지급 폼, 성과형 광고 중지 제어 및 일별·월별 통계 엑셀 다운로드를 구현했습니다.",
+        "troubleshooting": [],
+        "metrics": [],
+        "year": "2025",
+        "madeAt": "잡코리아 (현 웍스피어)",
+        "isFeatured": false
+      },
+      {
+        "id": "jobkorea-chat-cms",
+        "title": "잡코리아 Chat CMS 개발",
+        "subtitle": "채팅방·신고 내역·금칙어·대표 채널 및 통계 운영 관리 CMS 구축",
+        "role": "프론트엔드 UI/UX 개발",
+        "image": [],
+        "period": {
+          "start": "2025.01",
+          "end": "2025.02"
+        },
+        "techStack": [
+          {
+            "category": "frontend",
+            "name": "Next.js (App Router)"
+          },
+          {
+            "category": "frontend",
+            "name": "TypeScript"
+          },
+          {
+            "category": "frontend",
+            "name": "TanStack Query"
+          },
+          {
+            "category": "frontend",
+            "name": "AG Grid Community"
+          },
+          {
+            "category": "frontend",
+            "name": "Day.js"
+          },
+          {
+            "category": "frontend",
+            "name": "react-intersection-observer"
+          },
+          {
+            "category": "devops",
+            "name": "GitLab"
+          },
+          {
+            "category": "ide",
+            "name": "Cursor"
+          },
+          {
+            "category": "ide",
+            "name": "Slack"
+          },
+          {
+            "category": "ide",
+            "name": "Jira"
+          },
+          {
+            "category": "ide",
+            "name": "Confluence"
+          },
+          {
+            "category": "ide",
+            "name": "Figma"
+          }
+        ],
+        "summary": "Next.js(App Router) 및 TypeScript 기반 채팅 서비스 운영 관리 CMS 프론트엔드를 설계·개발했습니다. AG Grid 기반 채팅방·신고 내역 조회, 채팅 메시지 무한 스크롤, 개인정보 마스킹 해제 및 열람 확인 절차, 서비스별 금칙어 실서버 반영, 대표 채널 관리 및 통계 대시보드·엑셀 다운로드를 구현했습니다.",
+        "troubleshooting": [],
+        "metrics": [],
+        "year": "2025",
+        "madeAt": "잡코리아 (현 웍스피어)",
+        "isFeatured": false
       },
       {
         "id": "jobkorea-renewal",
@@ -772,7 +1009,7 @@
           "demo": "https://www.jobkorea.co.kr"
         },
         "year": "2024",
-        "madeAt": "웍스피어 유한책임회사",
+        "madeAt": "잡코리아 (현 웍스피어)",
         "isFeatured": false
       },
       {
@@ -1182,10 +1419,24 @@
           "Next.js (App Router)",
           "React",
           "TypeScript",
+          "JavaScript (ES6+)",
+          "jQuery",
           "vanilla-extract",
+          "SCSS (Sass)",
           "Zustand",
           "TanStack Query",
-          "WebSocket (STOMP)"
+          "React Hook Form",
+          "AG Grid",
+          "Day.js",
+          "Axios"
+        ]
+      },
+      {
+        "title": "실시간 통신",
+        "skills": [
+          "WebSocket",
+          "StompJS",
+          "SockJS"
         ]
       },
       {
@@ -1194,6 +1445,8 @@
           "Node.js",
           "AWS API Gateway",
           "AWS Lambda (Serverless)",
+          "AWS S3",
+          "AWS SDK",
           "REST API Design",
           "Bearer Token Auth"
         ]
@@ -1204,7 +1457,36 @@
           "시맨틱 HTML / CSS",
           "웹 접근성 (접근성 인증마크 획득)",
           "반응형 웹 설계",
-          "크로스 브라우징 대응"
+          "크로스 브라우징 대응",
+          "SEO 최적화"
+        ]
+      },
+      {
+        "title": "분석 및 성능 최적화",
+        "skills": [
+          "GA4 (Google Analytics 4)",
+          "Lighthouse"
+        ]
+      },
+      {
+        "title": "협업 및 디자인 도구",
+        "skills": [
+          "Git",
+          "GitHub",
+          "GitLab",
+          "Bitbucket",
+          "SVN",
+          "Jira",
+          "Confluence",
+          "Slack",
+          "Trello",
+          "Figma",
+          "Photoshop",
+          "Illustrator",
+          "InDesign",
+          "VS Code",
+          "Cursor",
+          "Kiro"
         ]
       }
     ]
@@ -1214,23 +1496,75 @@
       "name": "James Kim",
       "role": "Frontend Developer",
       "tagline": "I build accessible, pixel-perfect experiences for the web.",
-      "aboutMe": "I’m a frontend engineer with a deep passion for building **accessible, pixel-perfect user interfaces** that bridge the gap between design and scalable engineering. I take pride in crafting clean, semantic code and have a sharp eye for the small, critical details that elevate user experience.\n\nPreviously, I was at **Worksphere**, where I designed and built robust platform structures, such as dynamic menu engines and fine-grained navigation controls. I also actively drove frontend architecture, leading the **layout publishing for major service renewals at JobKorea**, and constructed highly reliable, offline-resilient **WebSocket architecture for real-time AI chatting**.\n\nOver the years, I’ve worked across diverse environments — partnering with startups, outsourcing agencies, and major platforms like **Toss Albar**, **Kistemp**, and **Netrue**. These experiences have shaped my expertise in web accessibility standards, cross-browser compatibility, and modular frontend architectures.\n\nIn my spare time, you can usually find me researching new web standards, looking through design concepts, or enjoying my time offline recharging for the next build.",
+      "aboutMe": "I’m a frontend engineer with a deep passion for building **accessible, pixel-perfect user interfaces** that bridge the gap between design and scalable engineering. I take pride in crafting clean, semantic code and have a sharp eye for the small, critical details that elevate user experience.\n\nPreviously, I was at **JobKorea (now Worksphere)**, where I designed and built robust platform structures, such as dynamic menu engines and fine-grained navigation controls. I also actively drove frontend architecture, leading the **layout publishing for major service renewals at JobKorea**, and constructed highly reliable, offline-resilient **WebSocket architecture for real-time AI chatting**.\n\nOver the years, I’ve worked across diverse environments — partnering with startups, outsourcing agencies, and major platforms like **Toss Albar**, **Kistemp**, and **Netrue**. These experiences have shaped my expertise in web accessibility standards, cross-browser compatibility, and modular frontend architectures.\n\nIn my spare time, you can usually find me researching new web standards, looking through design concepts, or enjoying my time offline recharging for the next build.",
       "github": "https://github.com/cooolpower",
       "email": "developerjameskim@gmail.com",
       "resume": "/resume_en.pdf"
     },
     "careers": [
       {
-        "company": "Worksphere LLC (formerly JobKorea)",
+        "company": "Insplanet",
+        "employmentType": "freelance",
+        "role": "Frontend Developer",
+        "period": "2026.10 - 2026.11",
+        "description": "Led the Next.js-based frontend renewal of **Korean Air's Crewlink internal cabin crew operations system**, driving the **WebUI conversion** of legacy business programs and building new application & approval systems.",
+        "link": "https://www.unknown.co.kr",
+        "groupLinks": {
+          "Korean Air Crewlink Renewal": ""
+        },
+        "achievements": [
+          "[Korean Air Crewlink Renewal] **Developed the frontend renewal of the internal cabin crew operations system** using Next.js and React",
+          "[Korean Air Crewlink Renewal] **Implemented integrated FAQ & Document management features** and designed **role-specific UIs for users and administrators**",
+          "[Korean Air Crewlink Renewal] **Built English Lounge course enrollment** and **administrator course management features**",
+          "[Korean Air Crewlink Renewal] **Converted the parking subsidy application system to a WebUI** and implemented **application & approval workflows**",
+          "[Korean Air Crewlink Renewal] **Built a new early-morning/late-night transportation expense system from scratch** and implemented **receipt OCR-integrated UIs**",
+          "[Korean Air Crewlink Renewal] **Delivered responsive UIs tailored for PC / Tablet / Mobile** and improved screen structures",
+          "[Korean Air Crewlink Renewal] **Adopted an AI development tool (Kiro) in the development process** to boost implementation productivity"
+        ],
+        "skills": [
+          "scss",
+          "js",
+          "react",
+          "next",
+          "typescript",
+          "git",
+          "github",
+          "figma",
+          "kiro",
+          "web standards",
+          "web accessibility"
+        ],
+        "projectSkills": {
+          "Korean Air Crewlink Renewal": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "SCSS",
+            "Responsive UI",
+            "OCR",
+            "RBAC",
+            "Kiro"
+          ]
+        }
+      },
+      {
+        "company": "JobKorea",
+        "employmentType": "fulltime",
         "role": "Frontend Developer",
         "period": "2024.05 - 2026.01",
-        "description": "Led **platform-level contributions** by designing a common UI library, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
+        "description": "Led **platform-level contributions** by designing a common UI library and building **point & chat admin CMS platforms**, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
         "link": "https://www.jobkorea.co.kr",
         "groupLinks": {
           "공통 헤더 컴포넌트": "https://www.jobkorea.co.kr",
           "잡코리아 리뉴얼": "https://www.jobkorea.co.kr",
           "알바몬 AI 채팅": "https://www.jobkorea.co.kr",
-          "토스 Open API (토스알바)": "https://alba.toss.im"
+          "토스 Open API (토스알바)": "https://alba.toss.im",
+          "Common Header Component": "https://www.jobkorea.co.kr",
+          "JobKorea Renewal": "https://www.jobkorea.co.kr",
+          "Albamon AI Chatting": "https://www.jobkorea.co.kr",
+          "Toss Open API (TossAlba)": "https://alba.toss.im",
+          "JobKorea Point CMS Development": "",
+          "JobKorea Chat CMS Development": ""
         },
         "achievements": [
           "[Toss Open API (TossAlba)] **Architected serverless AWS API Gateway + Lambda configurations** and implemented data modeling & transformation pipelines",
@@ -1238,6 +1572,20 @@
           "[Albamon AI Chatting] **Designed real-time WebSocket messaging UI architectures** and formulated instant messaging state synchronization algorithms",
           "[Albamon AI Chatting] **Configured STOMP subscriptions with exponential backoff automatic reconnection** and optimistic UI updates to reduce user-perceived latencies",
           "[Albamon AI Chatting] **Constructed session resilience logic** to prevent packet loss when mobile browsers wake up from sleep states",
+          "[JobKorea Point CMS Development] **Architected and developed a Point (BizMoney) management CMS frontend** using Next.js and TypeScript",
+          "[JobKorea Point CMS Development] **Built an AG Grid-based ad budget, payment & refund management system** with multi-condition data search and inquiry",
+          "[JobKorea Point CMS Development] **Implemented point issuance, payment history & refund management** via TanStack Query server-state management and API integration",
+          "[JobKorea Point CMS Development] **Developed a two-stage (1st & 2nd) refund approval workflow** and approval/rejection status management",
+          "[JobKorea Point CMS Development] **Implemented point issuance forms and validation logic** using React Hook Form",
+          "[JobKorea Point CMS Development] **Built performance ad budget monitoring** and role-based **ad suspension controls** for administrators",
+          "[JobKorea Point CMS Development] **Developed daily/monthly point accrual, usage, refund & expiration statistics** with **Excel export**",
+          "[JobKorea Chat CMS Development] **Architected and developed a chat service operations management CMS frontend** using Next.js and TypeScript",
+          "[JobKorea Chat CMS Development] **Built an AG Grid-based chat room & report management system** with search by member type, date range, and user ID",
+          "[JobKorea Chat CMS Development] **Integrated TanStack Query server-state management and APIs** with **infinite scroll and pagination** for chat messages",
+          "[JobKorea Chat CMS Development] **Implemented member name/contact unmasking** and **privacy access confirmation workflows** for personal data protection",
+          "[JobKorea Chat CMS Development] **Built service-specific chat banned-word CRUD** and live production sync features",
+          "[JobKorea Chat CMS Development] **Implemented representative channel management** across main and sub-services",
+          "[JobKorea Chat CMS Development] **Developed statistics dashboards** (room creation trends, traffic sources, member age groups) and **Excel export**",
           "[Common Header Component] **Formulated GNB components using Next.js & TypeScript** to enforce design layout standardizations across the engineering organization",
           "[Common Header Component] **Established dynamic navigation engines backed by Admin platforms** to deliver Role-Based Access Control (RBAC) component rendering",
           "[Common Header Component] **Leveraged Zustand for global state management** and utilized AWS S3 to optimize security access policies & history logs",
@@ -1267,7 +1615,14 @@
           "websocket",
           "stomp",
           "vanilla-extract",
-          "zustand"
+          "zustand",
+          "tanstack query",
+          "react hook form",
+          "ag grid",
+          "day.js",
+          "gitlab",
+          "cursor",
+          "slack"
         ],
         "projectSkills": {
           "Toss Open API (TossAlba)": [
@@ -1283,6 +1638,22 @@
             "STOMP",
             "Zustand",
             "UX Optimization"
+          ],
+          "JobKorea Point CMS Development": [
+            "Next.js (App Router)",
+            "TypeScript",
+            "TanStack Query",
+            "React Hook Form",
+            "AG Grid Community",
+            "Day.js"
+          ],
+          "JobKorea Chat CMS Development": [
+            "Next.js (App Router)",
+            "TypeScript",
+            "TanStack Query",
+            "AG Grid Community",
+            "Day.js",
+            "react-intersection-observer"
           ],
           "Common Header Component": [
             "Next.js",
@@ -1303,6 +1674,7 @@
       },
       {
         "company": "Kistemp Group Co., Ltd.",
+        "employmentType": "freelance",
         "role": "Web Publisher",
         "period": "2016.02 - 2016.07",
         "description": "Led web standardization and Web Accessibility (WA) certification compliance for major recruitment platforms including **JobKorea, Albamon, and Gamejob**, dedicated to improving information accessibility.",
@@ -1331,6 +1703,7 @@
       },
       {
         "company": "Hyean",
+        "employmentType": "freelance",
         "role": "Web Publisher",
         "period": "2015.09 - 2015.12",
         "description": "Performed semantic markup and web publishing for the **Ministry of Public Safety and Security** public portals, complying with strict web standards.",
@@ -1349,6 +1722,7 @@
       },
       {
         "company": "A-Mass Consulting",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2015.07 - 2015.08",
         "description": "Established web standardization framework and publishing structure guidelines for **Ezwel Welfare Center** portal to facilitate systematic UI development.",
@@ -1368,6 +1742,7 @@
       },
       {
         "company": "Centvision Co., Ltd.",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2014.10 - 2015.04",
         "description": "Delivered **responsive UI markup** and cross-browsing optimizations tailored for various mobile apps and web platforms.",
@@ -1390,6 +1765,7 @@
       },
       {
         "company": "Tom & Rabbit",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2014.05 - 2014.08",
         "description": "Managed **UI publishing and layout design** for large-scale e-commerce and shopping platforms, ensuring cross-browser and mobile compatibility.",
@@ -1411,6 +1787,7 @@
       },
       {
         "company": "MedBirdie",
+        "employmentType": "fulltime",
         "role": "Web Publisher (Overseas Experience)",
         "period": "2013.02 - 2014.02",
         "description": "Led multi-device markup and publishing design for the **Hong Kong Government e-book** project and **KEYPAD magazine** layouts as part of an overseas collaboration.",
@@ -1436,6 +1813,7 @@
       },
       {
         "company": "Netrue Consulting Group",
+        "employmentType": "fulltime",
         "role": "Web Publisher",
         "period": "2011.01 - 2012.10",
         "description": "Executed web standardization and Web Accessibility (WA) renewals for Hana Bank and affiliates.",
@@ -1463,6 +1841,7 @@
       },
       {
         "company": "Hana Bank",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2010.09 - 2011.01",
         "description": "Managed web standard layout assets and operated financial portals as a freelancer.",
@@ -1489,6 +1868,7 @@
       },
       {
         "company": "R’s Company",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2010.05 - 2010.05",
         "description": "Built the Rotiple Sky official website.",
@@ -1506,6 +1886,7 @@
       },
       {
         "company": "Medical Portal",
+        "employmentType": "freelance",
         "role": "Web Designer & Publisher (Freelancer)",
         "period": "2009.11 - 2009.11",
         "description": "Designed user interfaces and published responsive layouts for multiple **hospital portal sites**.",
@@ -1523,6 +1904,7 @@
       },
       {
         "company": "Paran",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2009.05 - 2009.05",
         "description": "Implemented the web chatting layout for Paran.com.",
@@ -1538,6 +1920,7 @@
       },
       {
         "company": "Onbinet",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2008.09 - 2008.09",
         "description": "Performed website UI publishing and layout maintenance.",
@@ -1556,6 +1939,7 @@
       },
       {
         "company": "All F",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2008.01 - 2008.04",
         "description": "Published AllF portal site and political campaign promo pages.",
@@ -1573,6 +1957,7 @@
       },
       {
         "company": "Mirae Asset",
+        "employmentType": "freelance",
         "role": "Web Publisher (Freelancer)",
         "period": "2007.12 - 2007.12",
         "description": "Built the multi-lingual global corporate website for **Mirae Asset Vietnam branch**, ensuring regional alignment and optimization.",
@@ -1590,6 +1975,7 @@
       },
       {
         "company": "BETHE Co., Ltd.",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2007.02 - 2007.08",
         "description": "Designed user interfaces and published responsive layouts for multiple **hospital portal sites**.",
@@ -1612,6 +1998,7 @@
       },
       {
         "company": "Sat Community",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2006.01 - 2006.10",
         "description": "Managed UI components for HP Online Store and developed portal systems for diverse public entities.",
@@ -1637,6 +2024,7 @@
       },
       {
         "company": "YM Agency",
+        "employmentType": "fulltime",
         "role": "Web Designer & Publisher",
         "period": "2004.11 - 2005.12",
         "description": "Managed educational templates and public learning portals.",
@@ -1659,6 +2047,7 @@
       },
       {
         "company": "ImageMate",
+        "employmentType": "fulltime",
         "role": "Web Designer",
         "period": "2004.04 - 2004.05",
         "description": "Managed HP Online Store layout and public learning portals.",
@@ -1777,7 +2166,7 @@
           }
         ],
         "year": "2025",
-        "madeAt": "Worksphere LLC",
+        "madeAt": "JobKorea (now Worksphere)",
         "isFeatured": true
       },
       {
@@ -1875,8 +2264,142 @@
           }
         ],
         "year": "2025",
-        "madeAt": "Worksphere LLC",
+        "madeAt": "JobKorea (now Worksphere)",
         "isFeatured": true
+      },
+      {
+        "id": "jobkorea-point-cms",
+        "title": "JobKorea Point CMS Development",
+        "subtitle": "Admin CMS for Point (BizMoney) issuance, payment/refund approvals & ad budget operations",
+        "role": "Frontend UI/UX Developer",
+        "image": [],
+        "period": {
+          "start": "2025.02",
+          "end": "2025.03"
+        },
+        "techStack": [
+          {
+            "category": "frontend",
+            "name": "Next.js (App Router)"
+          },
+          {
+            "category": "frontend",
+            "name": "TypeScript"
+          },
+          {
+            "category": "frontend",
+            "name": "TanStack Query"
+          },
+          {
+            "category": "frontend",
+            "name": "React Hook Form"
+          },
+          {
+            "category": "frontend",
+            "name": "AG Grid Community"
+          },
+          {
+            "category": "frontend",
+            "name": "Day.js"
+          },
+          {
+            "category": "devops",
+            "name": "GitLab"
+          },
+          {
+            "category": "ide",
+            "name": "Cursor"
+          },
+          {
+            "category": "ide",
+            "name": "Slack"
+          },
+          {
+            "category": "ide",
+            "name": "Jira"
+          },
+          {
+            "category": "ide",
+            "name": "Confluence"
+          },
+          {
+            "category": "ide",
+            "name": "Figma"
+          }
+        ],
+        "summary": "Architected and developed the Point (BizMoney) management CMS frontend using Next.js (App Router) and TypeScript. Implemented AG Grid-based ad budget/payment/refund inquiries, two-stage (1st & 2nd) refund approval workflows, React Hook Form point issuance forms, performance ad suspension controls, and daily/monthly statistics with Excel export.",
+        "troubleshooting": [],
+        "metrics": [],
+        "year": "2025",
+        "madeAt": "JobKorea (now Worksphere)",
+        "isFeatured": false
+      },
+      {
+        "id": "jobkorea-chat-cms",
+        "title": "JobKorea Chat CMS Development",
+        "subtitle": "Admin CMS for chat rooms, user reports, banned words, representative channels & analytics",
+        "role": "Frontend UI/UX Developer",
+        "image": [],
+        "period": {
+          "start": "2025.01",
+          "end": "2025.02"
+        },
+        "techStack": [
+          {
+            "category": "frontend",
+            "name": "Next.js (App Router)"
+          },
+          {
+            "category": "frontend",
+            "name": "TypeScript"
+          },
+          {
+            "category": "frontend",
+            "name": "TanStack Query"
+          },
+          {
+            "category": "frontend",
+            "name": "AG Grid Community"
+          },
+          {
+            "category": "frontend",
+            "name": "Day.js"
+          },
+          {
+            "category": "frontend",
+            "name": "react-intersection-observer"
+          },
+          {
+            "category": "devops",
+            "name": "GitLab"
+          },
+          {
+            "category": "ide",
+            "name": "Cursor"
+          },
+          {
+            "category": "ide",
+            "name": "Slack"
+          },
+          {
+            "category": "ide",
+            "name": "Jira"
+          },
+          {
+            "category": "ide",
+            "name": "Confluence"
+          },
+          {
+            "category": "ide",
+            "name": "Figma"
+          }
+        ],
+        "summary": "Architected and developed the chat service operations CMS frontend using Next.js (App Router) and TypeScript. Implemented AG Grid-based chat room & report management, infinite-scrolling chat message views, privacy unmasking & access confirmation workflows, live banned-word CRUD, representative channel management, and statistics dashboards with Excel export.",
+        "troubleshooting": [],
+        "metrics": [],
+        "year": "2025",
+        "madeAt": "JobKorea (now Worksphere)",
+        "isFeatured": false
       },
       {
         "id": "jobkorea-renewal",
@@ -1948,7 +2471,7 @@
           "demo": "https://www.jobkorea.co.kr"
         },
         "year": "2024",
-        "madeAt": "Worksphere LLC",
+        "madeAt": "JobKorea (now Worksphere)",
         "isFeatured": false
       },
       {
@@ -2358,10 +2881,24 @@
           "Next.js (App Router)",
           "React",
           "TypeScript",
+          "JavaScript (ES6+)",
+          "jQuery",
           "vanilla-extract",
+          "SCSS (Sass)",
           "Zustand",
           "TanStack Query",
-          "WebSocket (STOMP)"
+          "React Hook Form",
+          "AG Grid",
+          "Day.js",
+          "Axios"
+        ]
+      },
+      {
+        "title": "Real-time Communication",
+        "skills": [
+          "WebSocket",
+          "StompJS",
+          "SockJS"
         ]
       },
       {
@@ -2370,6 +2907,8 @@
           "Node.js",
           "AWS API Gateway",
           "AWS Lambda (Serverless)",
+          "AWS S3",
+          "AWS SDK",
           "REST API Design",
           "Bearer Token Auth"
         ]
@@ -2380,7 +2919,36 @@
           "Semantic HTML / CSS",
           "Web Accessibility (WA Certified)",
           "Responsive Web Layouts",
-          "Cross-Browser Compatibility"
+          "Cross-Browser Compatibility",
+          "SEO Optimization"
+        ]
+      },
+      {
+        "title": "Analytics & Performance",
+        "skills": [
+          "GA4 (Google Analytics 4)",
+          "Lighthouse"
+        ]
+      },
+      {
+        "title": "Collaboration & Design Tools",
+        "skills": [
+          "Git",
+          "GitHub",
+          "GitLab",
+          "Bitbucket",
+          "SVN",
+          "Jira",
+          "Confluence",
+          "Slack",
+          "Trello",
+          "Figma",
+          "Photoshop",
+          "Illustrator",
+          "InDesign",
+          "VS Code",
+          "Cursor",
+          "Kiro"
         ]
       }
     ]

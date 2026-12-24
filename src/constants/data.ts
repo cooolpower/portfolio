@@ -132,13 +132,15 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
       "employmentType": "fulltime",
       "role": "Frontend Developer",
       "period": "2024.05 - 2026.01",
-      "description": "공통 UI 라이브러리 설계를 통한 **플랫폼 레벨 기여**를 이끌었으며, 고가용성 **실시간 AI 채팅** 시스템 개발 및 **외부 파트너십 API 연동** 인프라 구축을 주도했습니다.",
+      "description": "공통 UI 라이브러리 설계를 통한 **플랫폼 레벨 기여**와 포인트·채팅 **운영 관리 CMS 구축**을 이끌었으며, 고가용성 **실시간 AI 채팅** 시스템 개발 및 **외부 파트너십 API 연동** 인프라 구축을 주도했습니다.",
       "link": "https://www.jobkorea.co.kr",
       "groupLinks": {
         "공통 헤더 컴포넌트": "https://www.jobkorea.co.kr",
         "잡코리아 리뉴얼": "https://web.archive.org/web/20191224224437/https://www.jobkorea.co.kr/",
         "알바몬 AI 채팅": "https://chat-front.albamon.com/personal/2/chat-list",
-        "토스 Open API (토스알바)": "https://alba.toss.im"
+        "토스 Open API (토스알바)": "https://alba.toss.im",
+        "잡코리아 Point CMS 개발": "",
+        "잡코리아 Chat CMS 개발": ""
       },
       "achievements": [
         "[토스 Open API (토스알바)] **AWS API Gateway + Lambda 서버리스 아키텍처 설계** 및 **내부 데이터 모델 재정의 및 응답 가공 로직 구현**",
@@ -146,6 +148,20 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "[알바몬 AI 채팅] **WebSocket 기반의 AI 채팅 UI 아키텍처 설계** 및 **실시간 메시지 상태 동기화 로직 구현**",
         "[알바몬 AI 채팅] **지수 백오프(Exponential Backoff) 자동 재연결** 및 **낙관적 업데이트(Optimistic Updates)**를 적용하여 사용자 체감 지연 시간 단축",
         "[알바몬 AI 채팅] **모바일 브라우저 슬립 상태 복구 시 데이터 유실 방지**를 위한 세션 관리 로직 설계",
+        "[잡코리아 Point CMS 개발] **Next.js 및 TypeScript 기반 포인트(비즈머니) 관리 CMS 프론트엔드** 설계 및 개발",
+        "[잡코리아 Point CMS 개발] **AG Grid 기반 광고 예산, 결제 및 환불 내역 관리 시스템** 구현과 **조건별 데이터 검색 및 조회** 기능 개발",
+        "[잡코리아 Point CMS 개발] **TanStack Query 기반 서버 상태 관리 및 API 연동**을 통한 포인트 지급, 결제 내역 및 환불 관리 기능 구현",
+        "[잡코리아 Point CMS 개발] **환불 1·2차 승인 프로세스** 및 승인·반려 상태에 따른 관리 기능 구현",
+        "[잡코리아 Point CMS 개발] **React Hook Form 기반 포인트 지급 입력 폼** 및 유효성 검증 로직 구현",
+        "[잡코리아 Point CMS 개발] **성과형 광고 예산 모니터링** 및 관리자 권한에 따른 **광고 중지 기능** 개발",
+        "[잡코리아 Point CMS 개발] **일별·월별 포인트 적립·사용·환불·소멸 통계 조회** 및 **엑셀 다운로드** 기능 구현",
+        "[잡코리아 Chat CMS 개발] **Next.js 및 TypeScript 기반 채팅 서비스 운영 관리 CMS 프론트엔드** 설계 및 개발",
+        "[잡코리아 Chat CMS 개발] **AG Grid 기반 채팅방 및 신고 내역 관리 시스템** 구현, **회원 유형·기간·아이디별 검색 및 데이터 조회** 기능 개발",
+        "[잡코리아 Chat CMS 개발] **TanStack Query 기반 서버 상태 관리 및 API 연동**, 채팅 메시지 **무한 스크롤 및 페이지네이션** 구현",
+        "[잡코리아 Chat CMS 개발] **개인정보 보호를 위한 회원 이름·연락처 마스킹 해제** 및 **개인정보 열람 확인 절차** 구현",
+        "[잡코리아 Chat CMS 개발] **서비스별 채팅 금칙어 등록·수정·삭제** 및 실서버 반영 기능 개발",
+        "[잡코리아 Chat CMS 개발] **메인 및 서브 서비스별 대표 채널 관리 기능** 구현",
+        "[잡코리아 Chat CMS 개발] **채팅방 개설 추이, 유입 경로 및 회원 연령별 통계 대시보드**와 **엑셀 다운로드** 기능 개발",
         "[공통 헤더 컴포넌트] **Next.js 및 TypeScript 기반의 전사 공통 헤더 및 GNB 컴포넌트 설계**로 UI 일관성 확보 및 협업 표준화",
         "[공통 헤더 컴포넌트] **Admin 시스템 연동 메뉴 관리 구조 설계** 및 **RBAC(역할 기반 접근 제어) 동적 렌더링 구현**",
         "[공통 헤더 컴포넌트] **Zustand 활용 전역 네비게이션 상태 관리 및 AWS S3 활용 히스토리 관리/보안 접근** 최적화",
@@ -175,11 +191,20 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "websocket",
         "stomp",
         "vanilla-extract",
-        "zustand"
+        "zustand",
+        "tanstack query",
+        "react hook form",
+        "ag grid",
+        "day.js",
+        "gitlab",
+        "cursor",
+        "slack"
       ],
       "projectSkills": {
         "토스 Open API (토스알바)": ["AWS API Gateway", "AWS Lambda", "Serverless", "Security", "REST API"],
         "알바몬 AI 채팅": ["React", "WebSocket", "STOMP", "Zustand", "UX Optimization"],
+        "잡코리아 Point CMS 개발": ["Next.js (App Router)", "TypeScript", "TanStack Query", "React Hook Form", "AG Grid Community", "Day.js"],
+        "잡코리아 Chat CMS 개발": ["Next.js (App Router)", "TypeScript", "TanStack Query", "AG Grid Community", "Day.js", "react-intersection-observer"],
         "공통 헤더 컴포넌트": ["Next.js", "TypeScript", "Zustand", "AWS S3", "RBAC"],
         "잡코리아 리뉴얼": ["React", "jQuery", "SCSS", "Lighthouse", "SEO", "Web Accessibility"]
       }
@@ -829,6 +854,68 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
       "isFeatured": true
     },
     {
+      "id": "jobkorea-point-cms",
+      "title": "잡코리아 Point CMS 개발",
+      "subtitle": "포인트(비즈머니) 지급·결제·환불 승인 및 광고 예산 운영 관리 CMS 구축",
+      "role": "프론트엔드 UI/UX 개발",
+      "image": [],
+      "period": {
+        "start": "2025.02",
+        "end": "2025.03"
+      },
+      "techStack": [
+        { "category": "frontend", "name": "Next.js (App Router)" },
+        { "category": "frontend", "name": "TypeScript" },
+        { "category": "frontend", "name": "TanStack Query" },
+        { "category": "frontend", "name": "React Hook Form" },
+        { "category": "frontend", "name": "AG Grid Community" },
+        { "category": "frontend", "name": "Day.js" },
+        { "category": "devops", "name": "GitLab" },
+        { "category": "ide", "name": "Cursor" },
+        { "category": "ide", "name": "Slack" },
+        { "category": "ide", "name": "Jira" },
+        { "category": "ide", "name": "Confluence" },
+        { "category": "ide", "name": "Figma" }
+      ],
+      "summary": "Next.js(App Router) 및 TypeScript 기반 포인트(비즈머니) 관리 CMS 프론트엔드를 설계·개발했습니다. AG Grid 기반 광고 예산·결제·환불 내역 조회, 환불 1·2차 승인 프로세스, React Hook Form 포인트 지급 폼, 성과형 광고 중지 제어 및 일별·월별 통계 엑셀 다운로드를 구현했습니다.",
+      "troubleshooting": [],
+      "metrics": [],
+      "year": "2025",
+      "madeAt": "잡코리아 (현 웍스피어)",
+      "isFeatured": false
+    },
+    {
+      "id": "jobkorea-chat-cms",
+      "title": "잡코리아 Chat CMS 개발",
+      "subtitle": "채팅방·신고 내역·금칙어·대표 채널 및 통계 운영 관리 CMS 구축",
+      "role": "프론트엔드 UI/UX 개발",
+      "image": [],
+      "period": {
+        "start": "2025.01",
+        "end": "2025.02"
+      },
+      "techStack": [
+        { "category": "frontend", "name": "Next.js (App Router)" },
+        { "category": "frontend", "name": "TypeScript" },
+        { "category": "frontend", "name": "TanStack Query" },
+        { "category": "frontend", "name": "AG Grid Community" },
+        { "category": "frontend", "name": "Day.js" },
+        { "category": "frontend", "name": "react-intersection-observer" },
+        { "category": "devops", "name": "GitLab" },
+        { "category": "ide", "name": "Cursor" },
+        { "category": "ide", "name": "Slack" },
+        { "category": "ide", "name": "Jira" },
+        { "category": "ide", "name": "Confluence" },
+        { "category": "ide", "name": "Figma" }
+      ],
+      "summary": "Next.js(App Router) 및 TypeScript 기반 채팅 서비스 운영 관리 CMS 프론트엔드를 설계·개발했습니다. AG Grid 기반 채팅방·신고 내역 조회, 채팅 메시지 무한 스크롤, 개인정보 마스킹 해제 및 열람 확인 절차, 서비스별 금칙어 실서버 반영, 대표 채널 관리 및 통계 대시보드·엑셀 다운로드를 구현했습니다.",
+      "troubleshooting": [],
+      "metrics": [],
+      "year": "2025",
+      "madeAt": "잡코리아 (현 웍스피어)",
+      "isFeatured": false
+    },
+    {
       "id": "jobkorea-renewal",
       "title": "잡코리아 대규모 리뉴얼 프로젝트",
       "subtitle": "메인/검색/이력서/공고 등 핵심 도메인 리뉴얼",
@@ -1314,6 +1401,9 @@ export const PORTFOLIO_DATA_KO: PortfolioData = {
         "SCSS (Sass)",
         "Zustand",
         "TanStack Query",
+        "React Hook Form",
+        "AG Grid",
+        "Day.js",
         "Axios"
       ]
     },
@@ -1430,13 +1520,19 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
       "employmentType": "fulltime",
       "role": "Frontend Developer",
       "period": "2024.05 - 2026.01",
-      "description": "Led **platform-level contributions** by designing a common UI library, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
+      "description": "Led **platform-level contributions** by designing a common UI library and building **point & chat admin CMS platforms**, developed high-availability **real-time AI chatting** systems, and drove **external partnership API integrations**.",
       "link": "https://www.jobkorea.co.kr",
       "groupLinks": {
         "공통 헤더 컴포넌트": "https://www.jobkorea.co.kr",
         "잡코리아 리뉴얼": "https://www.jobkorea.co.kr",
         "알바몬 AI 채팅": "https://www.jobkorea.co.kr",
-        "토스 Open API (토스알바)": "https://alba.toss.im"
+        "토스 Open API (토스알바)": "https://alba.toss.im",
+        "Common Header Component": "https://www.jobkorea.co.kr",
+        "JobKorea Renewal": "https://www.jobkorea.co.kr",
+        "Albamon AI Chatting": "https://www.jobkorea.co.kr",
+        "Toss Open API (TossAlba)": "https://alba.toss.im",
+        "JobKorea Point CMS Development": "",
+        "JobKorea Chat CMS Development": ""
       },
       "achievements": [
         "[Toss Open API (TossAlba)] **Architected serverless AWS API Gateway + Lambda configurations** and implemented data modeling & transformation pipelines",
@@ -1444,6 +1540,20 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "[Albamon AI Chatting] **Designed real-time WebSocket messaging UI architectures** and formulated instant messaging state synchronization algorithms",
         "[Albamon AI Chatting] **Configured STOMP subscriptions with exponential backoff automatic reconnection** and optimistic UI updates to reduce user-perceived latencies",
         "[Albamon AI Chatting] **Constructed session resilience logic** to prevent packet loss when mobile browsers wake up from sleep states",
+        "[JobKorea Point CMS Development] **Architected and developed a Point (BizMoney) management CMS frontend** using Next.js and TypeScript",
+        "[JobKorea Point CMS Development] **Built an AG Grid-based ad budget, payment & refund management system** with multi-condition data search and inquiry",
+        "[JobKorea Point CMS Development] **Implemented point issuance, payment history & refund management** via TanStack Query server-state management and API integration",
+        "[JobKorea Point CMS Development] **Developed a two-stage (1st & 2nd) refund approval workflow** and approval/rejection status management",
+        "[JobKorea Point CMS Development] **Implemented point issuance forms and validation logic** using React Hook Form",
+        "[JobKorea Point CMS Development] **Built performance ad budget monitoring** and role-based **ad suspension controls** for administrators",
+        "[JobKorea Point CMS Development] **Developed daily/monthly point accrual, usage, refund & expiration statistics** with **Excel export**",
+        "[JobKorea Chat CMS Development] **Architected and developed a chat service operations management CMS frontend** using Next.js and TypeScript",
+        "[JobKorea Chat CMS Development] **Built an AG Grid-based chat room & report management system** with search by member type, date range, and user ID",
+        "[JobKorea Chat CMS Development] **Integrated TanStack Query server-state management and APIs** with **infinite scroll and pagination** for chat messages",
+        "[JobKorea Chat CMS Development] **Implemented member name/contact unmasking** and **privacy access confirmation workflows** for personal data protection",
+        "[JobKorea Chat CMS Development] **Built service-specific chat banned-word CRUD** and live production sync features",
+        "[JobKorea Chat CMS Development] **Implemented representative channel management** across main and sub-services",
+        "[JobKorea Chat CMS Development] **Developed statistics dashboards** (room creation trends, traffic sources, member age groups) and **Excel export**",
         "[Common Header Component] **Formulated GNB components using Next.js & TypeScript** to enforce design layout standardizations across the engineering organization",
         "[Common Header Component] **Established dynamic navigation engines backed by Admin platforms** to deliver Role-Based Access Control (RBAC) component rendering",
         "[Common Header Component] **Leveraged Zustand for global state management** and utilized AWS S3 to optimize security access policies & history logs",
@@ -1473,11 +1583,20 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "websocket",
         "stomp",
         "vanilla-extract",
-        "zustand"
+        "zustand",
+        "tanstack query",
+        "react hook form",
+        "ag grid",
+        "day.js",
+        "gitlab",
+        "cursor",
+        "slack"
       ],
       "projectSkills": {
         "Toss Open API (TossAlba)": ["AWS API Gateway", "AWS Lambda", "Serverless", "Security", "REST API"],
         "Albamon AI Chatting": ["React", "WebSocket", "STOMP", "Zustand", "UX Optimization"],
+        "JobKorea Point CMS Development": ["Next.js (App Router)", "TypeScript", "TanStack Query", "React Hook Form", "AG Grid Community", "Day.js"],
+        "JobKorea Chat CMS Development": ["Next.js (App Router)", "TypeScript", "TanStack Query", "AG Grid Community", "Day.js", "react-intersection-observer"],
         "Common Header Component": ["Next.js", "TypeScript", "Zustand", "AWS S3", "RBAC"],
         "JobKorea Renewal": ["React", "jQuery", "SCSS", "Lighthouse", "SEO", "Web Accessibility"]
       }
@@ -2078,6 +2197,68 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
       "isFeatured": true
     },
     {
+      "id": "jobkorea-point-cms",
+      "title": "JobKorea Point CMS Development",
+      "subtitle": "Admin CMS for Point (BizMoney) issuance, payment/refund approvals & ad budget operations",
+      "role": "Frontend UI/UX Developer",
+      "image": [],
+      "period": {
+        "start": "2025.02",
+        "end": "2025.03"
+      },
+      "techStack": [
+        { "category": "frontend", "name": "Next.js (App Router)" },
+        { "category": "frontend", "name": "TypeScript" },
+        { "category": "frontend", "name": "TanStack Query" },
+        { "category": "frontend", "name": "React Hook Form" },
+        { "category": "frontend", "name": "AG Grid Community" },
+        { "category": "frontend", "name": "Day.js" },
+        { "category": "devops", "name": "GitLab" },
+        { "category": "ide", "name": "Cursor" },
+        { "category": "ide", "name": "Slack" },
+        { "category": "ide", "name": "Jira" },
+        { "category": "ide", "name": "Confluence" },
+        { "category": "ide", "name": "Figma" }
+      ],
+      "summary": "Architected and developed the Point (BizMoney) management CMS frontend using Next.js (App Router) and TypeScript. Implemented AG Grid-based ad budget/payment/refund inquiries, two-stage (1st & 2nd) refund approval workflows, React Hook Form point issuance forms, performance ad suspension controls, and daily/monthly statistics with Excel export.",
+      "troubleshooting": [],
+      "metrics": [],
+      "year": "2025",
+      "madeAt": "JobKorea (now Worksphere)",
+      "isFeatured": false
+    },
+    {
+      "id": "jobkorea-chat-cms",
+      "title": "JobKorea Chat CMS Development",
+      "subtitle": "Admin CMS for chat rooms, user reports, banned words, representative channels & analytics",
+      "role": "Frontend UI/UX Developer",
+      "image": [],
+      "period": {
+        "start": "2025.01",
+        "end": "2025.02"
+      },
+      "techStack": [
+        { "category": "frontend", "name": "Next.js (App Router)" },
+        { "category": "frontend", "name": "TypeScript" },
+        { "category": "frontend", "name": "TanStack Query" },
+        { "category": "frontend", "name": "AG Grid Community" },
+        { "category": "frontend", "name": "Day.js" },
+        { "category": "frontend", "name": "react-intersection-observer" },
+        { "category": "devops", "name": "GitLab" },
+        { "category": "ide", "name": "Cursor" },
+        { "category": "ide", "name": "Slack" },
+        { "category": "ide", "name": "Jira" },
+        { "category": "ide", "name": "Confluence" },
+        { "category": "ide", "name": "Figma" }
+      ],
+      "summary": "Architected and developed the chat service operations CMS frontend using Next.js (App Router) and TypeScript. Implemented AG Grid-based chat room & report management, infinite-scrolling chat message views, privacy unmasking & access confirmation workflows, live banned-word CRUD, representative channel management, and statistics dashboards with Excel export.",
+      "troubleshooting": [],
+      "metrics": [],
+      "year": "2025",
+      "madeAt": "JobKorea (now Worksphere)",
+      "isFeatured": false
+    },
+    {
       "id": "jobkorea-renewal",
       "title": "JobKorea Service Renewal",
       "subtitle": "Major frontend layout renewal for JobKorea core web interfaces",
@@ -2563,6 +2744,9 @@ export const PORTFOLIO_DATA_EN: PortfolioData = {
         "SCSS (Sass)",
         "Zustand",
         "TanStack Query",
+        "React Hook Form",
+        "AG Grid",
+        "Day.js",
         "Axios"
       ]
     },
